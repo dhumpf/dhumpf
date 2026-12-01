@@ -10,4 +10,4 @@ I build ESP32 firmware, electronics and 3D printed parts in Alberta.
 | [Foothills Builds](https://foothillsbuilds.com/) | The blog. Firmware, electronics and teardowns, written up as I go |
 | [orca-git-sync](https://github.com/dhumpf/orca-git-sync) | OrcaSlicer plugin that syncs your user presets through a git repo. Latest release 0.4.1 |
 
-Questions or a part you need made: info@hit-con.ca
+Questions? -> info@hit-con.ca
