@@ -1,6 +1,6 @@
 # Daniel
 
-I build ESP32 firmware, electronics and 3D printed parts in Alberta.
+I build ESP32 firmware, electronics and 3D printed parts. And some other random stuff and things that just fall into my hands along the way.
 
 | Where | What |
 |---|---|
